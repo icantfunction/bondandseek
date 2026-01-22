@@ -3,6 +3,6 @@
   "private": true,
   "scripts": {
     "dev": "npx --yes http-server . -p 5173 -c-1",
-    "build": "echo \"No build step required\""
+    "build": "node build.js"
   }
 }

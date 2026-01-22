@@ -3,10 +3,11 @@ frontend:
   phases:
     build:
       commands:
-        - echo "No build step required"
+        - npm run build
   artifacts:
-    baseDirectory: .
+    baseDirectory: dist
     files:
       - "**/*"
   cache:
-    paths: []
+    paths:
+      - node_modules/**
